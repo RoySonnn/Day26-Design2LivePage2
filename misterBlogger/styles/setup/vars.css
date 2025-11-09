@@ -1,0 +1,18 @@
+:root {
+  --brand: #7ac142;
+  --brand-dark: #5f9c2f;
+  --text: #333;
+  --text-strong: #222;
+  --muted: #777;
+  --line: #eaeaea;
+  --bg: #fff;
+
+  --container-w: 980px;
+  --gutter: 24px;
+  --radius: 8px;
+  --shadow-1: 0 2px 10px rgba(0, 0, 0, 0.03);
+  --shadow-2: 0 4px 15px rgba(0, 0, 0, 0.08);
+
+  --t-fast: 0.2s;
+  --t: 0.3s;
+}

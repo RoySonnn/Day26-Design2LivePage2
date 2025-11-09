@@ -1,0 +1,33 @@
+.container,
+.main-content {
+  width: min(var(--container-w), calc(100% - 2 * var(--gutter)));
+  margin: 0 auto;
+}
+
+.main-content {
+  margin: 3rem auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.page-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: min(var(--container-w), calc(100% - 2 * var(--gutter)));
+  margin: 2rem auto 4rem;
+  border-top: 1px solid var(--line);
+  padding-top: 1.25rem;
+}
+
+.page-nav a {
+  font-weight: 700;
+  color: var(--text);
+  transition: color var(--t), transform var(--t-fast);
+}
+
+.page-nav a:hover {
+  color: var(--brand);
+  transform: translateY(-1px);
+}

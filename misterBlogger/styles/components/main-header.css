@@ -1,0 +1,60 @@
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 0;
+  width: min(var(--container-w), calc(100% - 2 * var(--gutter)));
+  margin: 0 auto;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+  position: relative;
+  z-index: 10;
+}
+
+.logo {
+  font-family: "Michroma", sans-serif;
+  font-size: 2rem;
+  color: var(--text-strong);
+  text-transform: uppercase;
+}
+
+.logo span {
+  color: var(--brand);
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 2rem;
+}
+
+.main-nav a {
+  font-weight: 700;
+  color: var(--text);
+  position: relative;
+  padding-bottom: 0.5rem;
+  transition: color var(--t);
+}
+
+.main-nav li.active > a,
+.main-nav a:hover {
+  color: var(--brand);
+}
+
+/* Underline effect */
+.main-nav li.active > a::after,
+.main-nav a:hover::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: var(--brand);
+}
+
+@media (max-width: 740px) {
+  .main-header {
+    padding: 1.25rem var(--gutter);
+    border-bottom: none;
+  }
+}

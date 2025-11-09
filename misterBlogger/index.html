@@ -4,15 +4,48 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Blogin.</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Michroma&display=swap"
+      rel="stylesheet"
+    />
+
     <link rel="stylesheet" href="styles/styles.css" />
   </head>
 
   <body>
     <header class="main-header">
       <div class="logo">Blogin<span>.</span></div>
-      <nav class="main-nav">
+
+      <button
+        class="hamburger"
+        id="hamburger-btn"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav">
         <ul>
-          <li class="active"><a href="#">Journal</a></li>
+          <li class="has-dropdown active">
+            <a
+              href="#"
+              id="journal-link"
+              aria-haspopup="true"
+              aria-expanded="false"
+              >Journal</a
+            >
+            <ul class="dropdown" aria-label="Journal archive">
+              <li><a href="#">October 2016</a></li>
+              <li><a href="#">January 2017</a></li>
+              <li><a href="#">April 2017</a></li>
+              <li><a href="#">July 2017</a></li>
+            </ul>
+          </li>
           <li><a href="#">About</a></li>
           <li><a href="#">Work</a></li>
           <li><a href="#">Contact</a></li>
@@ -22,7 +55,7 @@
 
     <main class="main-content">
       <article class="card">
-        <img class="card-image" src="/images/004.jpg" alt="" />
+        <img class="card-image" src="images/004.jpg" alt="Article image 1" />
         <div class="card-info">
           <h2 class="card-title">
             DUIS AUTE IRURE DOLOR IN HENDERIT IN VOLUPTATE.
@@ -37,7 +70,7 @@
       </article>
 
       <article class="card">
-        <img class="card-image" src="/images/002.jpg" alt="" />
+        <img class="card-image" src="images/002.jpg" alt="Article image 2" />
         <div class="card-info">
           <h2 class="card-title">
             DUIS AUTE IRURE DOLOR IN HENDERIT IN VOLUPTATE.
@@ -52,7 +85,7 @@
       </article>
 
       <article class="card">
-        <img class="card-image" src="/images/003.jpg" alt="" />
+        <img class="card-image" src="images/003.jpg" alt="Article image 3" />
         <div class="card-info">
           <h2 class="card-title">
             DUIS AUTE IRURE DOLOR IN HENDERIT IN VOLUPTATE.
@@ -86,5 +119,24 @@
         <a href="#"><img src="images/instagram-icon.png" alt="Instagram" /></a>
       </div>
     </footer>
+
+    <div class="modal" id="promo-modal">
+      <div class="modal-content">
+        <button class="modal-close" id="modal-close" aria-label="Close modal">
+          &times;
+        </button>
+        <h2>Join us to get access to the latest stories!</h2>
+        <form class="modal-form">
+          <input type="email" placeholder="Enter your email" required />
+          <div class="modal-actions">
+            <button type="submit" class="btn-submit">Submit</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="scripts/menu-toggle.js" defer></script>
+    <script src="scripts/modal.js" defer></script>
+    <script src="scripts/dropdown.js" defer></script>
   </body>
 </html>

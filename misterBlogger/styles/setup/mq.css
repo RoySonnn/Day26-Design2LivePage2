@@ -1,0 +1,21 @@
+@media (max-width: 1024px) {
+  .main-header {
+    padding: 1.5rem 5%;
+  }
+
+  .main-content {
+    width: 90%;
+  }
+
+  .card {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 740px) {
+  .page-nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+}
